@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sidebar Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            display: flex;
+        }
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            background: #411313;
+            color: white;
+            position: fixed;
+        }
+        .sidebar h2 {
+            margin-top: 0;
+        }
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 15px 0;
+        }
+        .content {
+            margin-left: 240px;
+            padding: 20px;
+            height: 100vh;
+            overflow-y: scroll;
+        }
+         .progress-box {
+            width: 400px;
+            background: #7c1111;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 50px;
+        }
+
+        .progress-bar {
+            width: 0;
+            height: 30px;
+            background: green;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            animation: fill 3s forwards;
+        }
+
+        @keyframes fill {
+            from {
+                width: 0;
+            }
+
+            to {
+                width: 75%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>Menu</h2>
+
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="content">
+        <h1>web page </h1>
+        <p>Coffee</p>
+        <p>tea</p>
+        <p>biscuit</p>
+       
+    </div>
+<div>
+    <h1>Tassk 16</h1>
+    <div class="progress-box">
+        <div class="progress-bar">
+            75%
+        </div>
+    </div>
+</div>
+</body>
+</html>
